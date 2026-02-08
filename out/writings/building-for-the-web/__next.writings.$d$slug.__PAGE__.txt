@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[22016,["/_next/static/chunks/3ce2a00487309fa2.js","/_next/static/chunks/8b2e6fc7d9dd9ff0.js"],""]
+3:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"QaHjV7Z2uYdC50fCRX5hN","rsc":["$","$1","c",{"children":[["$","article",null,{"className":"py-8 space-y-8","children":[["$","div",null,{"className":"space-y-4","children":[["$","$L2",null,{"href":"/writings","className":"text-sm text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100 transition-colors","children":"← Back to writings"}],["$","h1",null,{"className":"text-3xl font-bold tracking-tight","children":"Building for the Web"}],["$","p",null,{"className":"text-sm text-gray-500 dark:text-gray-400","children":"2025-11-20"}]]}],["$","div",null,{"className":"prose prose-gray dark:prose-invert max-w-none","dangerouslySetInnerHTML":{"__html":"<p>The web was originally designed as a document reader. Somewhere along the way, we decided it should be an application platform.</p>\n<h2>The Document Web</h2>\n<p>There is a certain beauty in a plain HTML page. It loads instantly. It is accessible by default.</p>\n"}}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
